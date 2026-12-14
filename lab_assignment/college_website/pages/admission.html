@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission | GCET Jammu</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="../index.html">
+        <img class="logo" src="../assets/images/college_images/college_logo.jpeg" alt="GCET Jammu logo">
+      </a>
+      <div class="brand">
+        <h1>Govt. College of Engineering and Technology, Jammu</h1>
+        <p>(Autonomous College)</p>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="students.html">Students</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="admission.html" class="active">Admission</a>
+        <a href="login.html" class="nav-right">Login</a>
+        <button id="theme-btn" class="theme-btn" type="button">Dark Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>Student Admission</h2>
+      <p>Fill in the form below to submit your enquiry.</p>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <section class="card">
+        <h2 class="section-title">Admission Form</h2>
+        <form id="admission-form" action="../php/process_admission.php" method="POST">
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input id="name" name="name" type="text" required placeholder="Enter your name">
+              <span id="hint-adm-name" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="roll_number">Roll Number *</label>
+              <input id="roll_number" name="roll_number" type="text" required placeholder="e.g. 2026CSE001">
+              <span id="hint-adm-roll" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth *</label>
+              <input id="dob" name="dob" type="date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required placeholder="Enter your email">
+              <span id="hint-adm-email" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="course">Course Applied For *</label>
+              <select id="course" name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="B.Tech CSE">B.Tech CSE</option>
+                <option value="B.Tech ECE">B.Tech ECE</option>
+                <option value="B.Tech Mechanical">B.Tech Mechanical</option>
+                <option value="B.Tech Civil">B.Tech Civil</option>
+                <option value="B.Tech Electrical">B.Tech Electrical</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mobile">Mobile Number *</label>
+              <input id="mobile" name="mobile" type="tel" required placeholder="10-digit mobile number">
+              <span id="hint-adm-mobile" class="field-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="hobbies">Hobbies</label>
+              <input id="hobbies" name="hobbies" type="text" placeholder="Reading, sports, coding...">
+            </div>
+          </div>
+
+          <div class="form-group radio-group">
+            <label>Gender *</label>
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Address *</label>
+            <textarea id="address" name="address" maxlength="200" required placeholder="Enter your address"></textarea>
+            <span id="address-char-count" class="char-count">0 / 200 characters</span>
+          </div>
+
+          <button class="btn" type="submit">Submit Application</button>
+          <button class="btn btn-secondary" type="reset">Reset</button>
+        </form>
+
+        <div class="form-links">
+          <a href="../php/admin_admissions.php">Manage Admissions (Admin Panel)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GCET Jammu. All Rights Reserved.</p>
+      <p>Government College of Engineering and Technology, Jammu</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/admission.js"></script>
+</body>
+
+</html>

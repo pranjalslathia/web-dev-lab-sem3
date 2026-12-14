@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | GCET Jammu</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="../index.html">
+        <img class="logo" src="../assets/images/college_images/college_logo.jpeg" alt="GCET Jammu logo">
+      </a>
+      <div class="brand">
+        <h1>Govt. College of Engineering and Technology, Jammu</h1>
+        <p>(Autonomous College)</p>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="students.html">Students</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="admission.html">Admission</a>
+        <a href="login.html" class="active nav-right">Login</a>
+        <button id="theme-btn" class="theme-btn" type="button">Dark Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h2>Student Login</h2>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="card login-box">
+        <h2 class="section-title">Sign In</h2>
+        <div id="login-message" style="display: none;"></div>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-identifier">Email or Roll Number *</label>
+            <input id="login-identifier" type="text" required placeholder="Enter email or roll number">
+            <span id="hint-login-id" class="field-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password *</label>
+            <div class="password-wrap">
+              <input id="login-password" type="password" required placeholder="Enter your password">
+              <button type="button" class="toggle-pw" data-target="login-password">Show</button>
+            </div>
+            <span id="hint-login-pw" class="field-error"></span>
+          </div>
+
+          <button type="submit" class="btn">Login</button>
+        </form>
+
+        <div class="form-links">
+          <p><a href="forgot-password.html">Forgot Password?</a></p>
+          <p>New student? <a href="register.html">Register Here</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GCET Jammu. All Rights Reserved.</p>
+      <p>Government College of Engineering and Technology, Jammu</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/auth.js"></script>
+</body>
+
+</html>
